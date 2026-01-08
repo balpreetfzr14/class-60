@@ -1,0 +1,39 @@
+<html>
+    <head>
+        <title>
+            Marks report
+        </title>
+    </head>
+    <body>
+        <fieldset>
+            <legend>
+                Enter marks
+            </legend>
+            
+<form
+
+oninput = "x.value=(parseInt(m1.value)+parseInt(m2.value)+parseInt(m3.value))/3">
+<label>enter marks</label><br>
+<select name="subject" id="subject">
+    <option value="Maths">Maths</option>
+    <option value="English">English</option>
+    <option value="science">science</option>
+</select>
+<input type="number" id="m1" name="m1"><br><br>
+<select name="subject2" id="subject2">
+    <option value="Maths">Maths</option>
+    <option value="English">English</option>
+    <option value="science">science</option>
+</select>
+<input type="number" id="m2" name="m2"><br><br>
+<select name="subject3" id="subject3">
+    <option value="Maths">Maths</option>
+    <option value="English">English</option>
+    <option value="science">science</option>
+</select>
+<input type="number" id="m3" name="m3"><br><br>
+<output name="x" for=" m1 m2 m3"></output>
+</form>
+        </fieldset>
+    </body>
+</html>
